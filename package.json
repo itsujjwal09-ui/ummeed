@@ -1,0 +1,46 @@
+{
+  "name": "ummeed",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline-first emergency communication app for disaster relief",
+  "keywords": [
+    "emergency",
+    "offline",
+    "SOS",
+    "disaster-relief"
+  ],
+  "main": "src/index.tsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "dependencies": {
+    "crypto-browserify": "^3.12.0",
+    "dexie": "^4.0.8",
+    "idb": "^8.0.0",
+    "leaflet": "^1.9.4",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "react-leaflet": "^4.2.1",
+    "react-router-dom": "^6.30.6"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^15.0.0",
+    "@types/leaflet": "^1.9.12",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "autoprefixer": "^10.7.1",
+    "jsdom": "^25.0.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5.5.0",
+    "vite": "^5.4.0",
+    "vite-plugin-pwa": "^0.20.0",
+    "vitest": "^2.0.0"
+  }
+}
